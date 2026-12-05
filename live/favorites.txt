@@ -50,6 +50,10 @@ Taiwan Indigenous TV,https://streamipcfapp.akamaized.net/live/_definst_/live_720
 TTV News,https://live.wcetv.com/hls/master-ttvnews.m3u8
 TVBS-Asia,http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
 WXTV,https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
+翡翠台,http://120.234.44.98:18180/TV00000000000000000032@HHZT
+TVB Plus,https://cdn3.indevs.in/stream/tvb/tvbp/
+港台电视31,https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
+KIX,https://freem3u.xyz/api/live/play.m3u8?vid=9901
 大陆卫视,#genre#
 安徽卫视,https://restream.pdtvhd.com/memfs/c1cd2ed0-3b2b-4c25-af98-a7fb0b1eb130.m3u8
 广东卫视,https://h5cul1yar48um3t.wcetv.com/hls/gdsatellite.m3u8
